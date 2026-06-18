@@ -37,7 +37,7 @@ jobs:
             IMAGE_TAG_BASE: prerelease,prerelease-jammy
     steps:
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up QEMU for multi-architecture builds
         uses: docker/setup-qemu-action@v4
@@ -165,7 +165,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           persist-credentials: true
 
@@ -328,7 +328,7 @@ jobs:
           - "1.8"
           - "1.9"
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set up QEMU for multi-architecture builds
         uses: docker/setup-qemu-action@v4
